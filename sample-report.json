@@ -1,0 +1,14 @@
+{
+  "url": "https://fieldnotes.studio",
+  "title": "Fieldnotes — a little room to think",
+  "scannedAt": "2026-12-13T00:00:00Z",
+  "stats": { "images": 12, "fields": 5 },
+  "summary": { "critical": 1, "serious": 2, "moderate": 2 },
+  "issues": [
+    { "title": "Images need text alternatives", "severity": "critical", "description": "Images without useful alternative text are invisible to people using screen readers. Add a concise description, or alt=\"\" when the image is decorative.", "snippet": "<img src=\"/images/quiet-morning.jpg\" class=\"hero-image\">", "wcag": "1.1.1 Non-text Content", "fix": "Add an alt attribute that describes the image's purpose." },
+    { "title": "Form field has no accessible name", "severity": "serious", "description": "People who use screen readers need a name that explains what to enter. Connect a visible label with for/id, or add an aria-label.", "snippet": "<input type=\"email\" placeholder=\"Your email address\">", "wcag": "4.1.2 Name, Role, Value", "fix": "Add a label and associate it with the field." },
+    { "title": "Form field has no accessible name", "severity": "serious", "description": "People who use screen readers need a name that explains what to enter. Connect a visible label with for/id, or add an aria-label.", "snippet": "<textarea placeholder=\"Leave a little note…\">", "wcag": "4.1.2 Name, Role, Value", "fix": "Add a label and associate it with the field." },
+    { "title": "Page language is missing", "severity": "moderate", "description": "Screen readers use the page language to pronounce content. Set the document language on the html element.", "snippet": "<html class=\"site-shell\">", "wcag": "3.1.1 Language of Page", "fix": "Add lang=\"en\" to the html element." },
+    { "title": "Link destination is unclear", "severity": "moderate", "description": "This link points nowhere. Give it a meaningful destination or use a button for an action.", "snippet": "<a href=\"#\" class=\"read-more\">", "wcag": "2.4.4 Link Purpose", "fix": "Use a real href or replace the link with a button." }
+  ]
+}

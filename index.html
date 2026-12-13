@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f2ec"><meta name="description" content="A friendlier way to find and fix accessibility issues on the web.">
+  <title>A11yScout — Make the web work for everyone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain"></div>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark"><i></i><i></i><i></i></span><span>a11y<span class="brand-light">scout</span></span></a><div class="top-right"><span class="local-status"><span></span> A little more inclusive, every scan</span><a class="github-link" href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noreferrer">The standards <span>↗</span></a></div></header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><div class="eyebrow"><span class="sparkle">✳</span> ACCESSIBILITY, WITH A HUMAN TOUCH</div><h1>Make room<br>for <span class="everyone">everyone<span class="underline"></span></span><span class="period">.</span></h1><p class="intro">A thoughtful little audit for the big, beautiful web.<br>Find the barriers. Learn why they matter. Fix them with care.</p></div>
+    <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="sun"><span>✳</span></div><div class="orbit-label label-a">INCLUSIVE BY DESIGN</div><div class="orbit-label label-b">THE WEB IS FOR ALL OF US</div><div class="dot dot-a"></div><div class="dot dot-b"></div><div class="dot dot-c"></div></div>
+  </section>
+  <section class="scan-card" aria-label="Start a website accessibility scan"><div class="scan-heading"><div><span class="step-label">01 / YOUR WEBSITE</span><h2>Where should we look?</h2></div><div class="scan-icon">↘</div></div><form id="scan-form"><label class="sr-only" for="url-input">Website URL</label><div class="url-row"><span class="url-icon">↗</span><input id="url-input" type="url" placeholder="https://your-website.com" autocomplete="url"><button id="scan-button" type="submit"><span class="button-text">Start the scan</span><span class="button-arrow">→</span></button></div></form><div class="scan-foot"><span><span class="tiny-lock">◌</span> Public pages only · Nothing is stored</span><button type="button" class="demo-link" id="demo-button">Or explore a sample report <span>↗</span></button></div><div id="scan-error" class="scan-error" role="alert" hidden></div></section>
+  <section id="results" class="results" hidden>
+    <div class="results-top"><div><span class="step-label">02 / THE FIELD NOTES</span><h2>Your accessibility snapshot</h2><div id="scan-meta" class="scan-meta"></div></div><div class="report-actions"><button id="share-button" class="text-button">↗ <span>Share</span></button><button id="download-button" class="download-button">↓ <span>Download report</span></button></div></div>
+    <div class="summary-grid" id="summary-grid"></div>
+    <div class="issues-layout"><div class="issue-list-wrap"><div class="issue-toolbar"><div><span class="step-label">WHAT WE FOUND</span><h3><span id="issue-count">0</span> things to make better</h3></div><div class="filters" role="group" aria-label="Filter issues"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="critical">Urgent</button><button class="filter" data-filter="serious">Worth a look</button></div></div><div id="issue-list" class="issue-list"></div><div id="empty-state" class="empty-state" hidden><span>✳</span><h3>Nothing got in the way.</h3><p>No issues found in these checks. That’s a lovely start.</p></div></div><aside class="preview-card"><div class="preview-head"><span class="step-label">IN CONTEXT</span><span class="live-dot">● LIVE PREVIEW</span></div><div class="browser-chrome"><span></span><span></span><span></span><div class="browser-url" id="preview-url">your-website.com</div></div><div id="preview-content" class="preview-content"><div class="preview-placeholder"><span>✳</span><p>Pick an issue to see<br>the affected element.</p></div></div><div class="preview-note"><span>↳</span><span>We show a small snippet of the element so you can find it in your page.</span></div></aside></div>
+  </section>
+  <section class="how-it-works"><div class="step-label">A SMALL TOOL FOR A BIGGER WEB</div><div class="how-grid"><article><span class="how-number">01</span><h3>Look closer</h3><p>We check the details that decide whether a page works for everyone.</p></article><article><span class="how-number">02</span><h3>Understand why</h3><p>Clear explanations connect each issue to a real human experience.</p></article><article><span class="how-number">03</span><h3>Make it better</h3><p>Practical fixes give you a kind place to start, one change at a time.</p></article></div></section>
+</main><footer><a class="brand footer-brand" href="#"><span class="brand-mark"><i></i><i></i><i></i></span><span>a11y<span class="brand-light">scout</span></span></a><span>Made with care for a web that welcomes everyone.</span><span class="footer-note">A first pass, not a full audit. ♡</span></footer>
+<script src="app.js"></script>
+</body></html>
